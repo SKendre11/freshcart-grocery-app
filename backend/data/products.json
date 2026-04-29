@@ -1,0 +1,847 @@
+[
+  {
+    "id": "1",
+    "name": "Fresh Bananas",
+    "price": 49,
+    "originalPrice": 59,
+    "discount": 17,
+    "category": "Fruits",
+    "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&h=300&fit=crop",
+    "description": "Ripe, golden bananas perfect for snacking, smoothies, or baking. Rich in potassium and natural energy.",
+    "unit": "per bunch",
+    "inStock": true,
+    "badge": "Best Seller",
+    "rating": 4.8,
+    "reviews": 234,
+    "tags": [
+      "popular",
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "2",
+    "name": "Organic Strawberries",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "category": "Fruits",
+    "image": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&h=300&fit=crop",
+    "description": "Sweet and juicy organic strawberries, hand-picked at peak ripeness. Perfect for desserts or eating fresh.",
+    "unit": "per box (16oz)",
+    "inStock": true,
+    "badge": "New",
+    "rating": 4.9,
+    "reviews": 189,
+    "tags": [
+      "organic",
+      "seasonal"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "3",
+    "name": "Gala Apples",
+    "price": 149,
+    "originalPrice": 149,
+    "discount": 0,
+    "category": "Fruits",
+    "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&h=300&fit=crop",
+    "description": "Crisp and sweet Gala apples with a beautiful red-gold skin. Great for snacking and salads.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 156,
+    "tags": [
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "4",
+    "name": "Fresh Avocados",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "category": "Fruits",
+    "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400&h=300&fit=crop",
+    "description": "Creamy Hass avocados, perfectly ripe. Ideal for guacamole, toast, or salads.",
+    "unit": "each",
+    "inStock": true,
+    "badge": "20% OFF",
+    "rating": 4.7,
+    "reviews": 312,
+    "tags": [
+      "popular",
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "5",
+    "name": "Baby Spinach",
+    "price": 79,
+    "originalPrice": 79,
+    "discount": 0,
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=300&fit=crop",
+    "description": "Tender baby spinach leaves, triple-washed and ready to eat. Perfect for salads and smoothies.",
+    "unit": "per bag (5oz)",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 98,
+    "tags": [
+      "organic",
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "6",
+    "name": "Vine Tomatoes",
+    "price": 49,
+    "originalPrice": 59,
+    "discount": 17,
+    "category": "Vegetables",
+    "image": "https://images.pexels.com/photos/1327838/pexels-photo-1327838.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop",
+    "description": "Vine-ripened tomatoes with deep red color and rich flavor. Perfect for cooking or slicing.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 121,
+    "tags": [
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "7",
+    "name": "Fresh Broccoli",
+    "price": 89,
+    "originalPrice": 89,
+    "discount": 0,
+    "category": "Vegetables",
+    "image": "/images/broccoli.png",
+    "description": "Crisp, dark green broccoli crowns packed with vitamins and fiber. Great steamed or roasted.",
+    "unit": "per head",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 87,
+    "tags": [
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "8",
+    "name": "Sweet Bell Peppers",
+    "price": 149,
+    "originalPrice": 179,
+    "discount": 17,
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=400&h=300&fit=crop",
+    "description": "Colorful trio of red, yellow, and green bell peppers. Crunchy and sweet, perfect for any dish.",
+    "unit": "3-pack",
+    "inStock": true,
+    "badge": "Best Seller",
+    "rating": 4.6,
+    "reviews": 145,
+    "tags": [
+      "popular",
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "9",
+    "name": "Whole Milk",
+    "price": 65,
+    "originalPrice": 65,
+    "discount": 0,
+    "category": "Dairy",
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400&h=300&fit=crop",
+    "description": "Fresh whole milk from local farms. Creamy, nutritious, and perfect for the whole family.",
+    "unit": "1 gallon",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 203,
+    "tags": [
+      "essential"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "10",
+    "name": "Greek Yogurt",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "category": "Dairy",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop",
+    "description": "Thick and creamy Greek yogurt with live active cultures. High in protein, low in sugar.",
+    "unit": "per tub (32oz)",
+    "inStock": true,
+    "badge": "New",
+    "rating": 4.7,
+    "reviews": 178,
+    "tags": [
+      "healthy",
+      "protein"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "11",
+    "name": "Cheddar Cheese",
+    "price": 249,
+    "originalPrice": 249,
+    "discount": 0,
+    "category": "Dairy",
+    "image": "https://images.unsplash.com/photo-1618164436241-4473940d1f5c?w=400&h=300&fit=crop",
+    "description": "Sharp cheddar cheese aged for rich, bold flavor. Perfect for sandwiches, burgers, and snacking.",
+    "unit": "per block (8oz)",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 134,
+    "tags": [
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "12",
+    "name": "Farm Fresh Eggs",
+    "price": 99,
+    "originalPrice": 129,
+    "discount": 23,
+    "category": "Dairy",
+    "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400&h=300&fit=crop",
+    "description": "Free-range eggs from pasture-raised hens. Rich yolks and superior taste.",
+    "unit": "dozen",
+    "inStock": true,
+    "badge": "20% OFF",
+    "rating": 4.8,
+    "reviews": 267,
+    "tags": [
+      "popular",
+      "essential"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "13",
+    "name": "Sourdough Bread",
+    "price": 149,
+    "originalPrice": 149,
+    "discount": 0,
+    "category": "Bakery",
+    "image": "https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop",
+    "description": "Artisan sourdough bread with a crispy crust and tangy, chewy interior. Freshly baked daily.",
+    "unit": "1 loaf",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.6,
+    "reviews": 156,
+    "tags": [
+      "artisan"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "14",
+    "name": "Chocolate Croissants",
+    "price": 249,
+    "originalPrice": 299,
+    "discount": 17,
+    "category": "Bakery",
+    "image": "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=400&h=300&fit=crop",
+    "description": "Flaky, buttery croissants filled with rich dark chocolate. A perfect breakfast treat.",
+    "unit": "4-pack",
+    "inStock": true,
+    "badge": "20% OFF",
+    "rating": 4.9,
+    "reviews": 289,
+    "tags": [
+      "popular",
+      "breakfast"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "15",
+    "name": "Whole Wheat Bread",
+    "price": 45,
+    "originalPrice": 45,
+    "discount": 0,
+    "category": "Bakery",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop",
+    "description": "Nutritious whole wheat bread made with 100% whole grains. Soft texture with nutty flavor.",
+    "unit": "1 loaf",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 112,
+    "tags": [
+      "healthy",
+      "essential"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "16",
+    "name": "Blueberry Muffins",
+    "price": 179,
+    "originalPrice": 219,
+    "discount": 18,
+    "category": "Bakery",
+    "image": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400&h=300&fit=crop",
+    "description": "Moist, fluffy muffins bursting with fresh blueberries. Made with real butter and vanilla.",
+    "unit": "4-pack",
+    "inStock": true,
+    "badge": "Best Seller",
+    "rating": 4.7,
+    "reviews": 198,
+    "tags": [
+      "popular",
+      "breakfast"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "17",
+    "name": "Orange Juice",
+    "price": 129,
+    "originalPrice": 129,
+    "discount": 0,
+    "category": "Beverages",
+    "image": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&h=300&fit=crop",
+    "description": "100% pure squeezed orange juice. No added sugars or preservatives. Refreshing and nutritious.",
+    "unit": "64oz",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 167,
+    "tags": [
+      "healthy",
+      "breakfast"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "18",
+    "name": "Sparkling Water",
+    "price": 199,
+    "originalPrice": 199,
+    "discount": 0,
+    "category": "Beverages",
+    "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=400&h=300&fit=crop",
+    "description": "Refreshing sparkling water with natural carbonation. Zero calories, zero sweeteners.",
+    "unit": "12-pack cans",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 89,
+    "tags": [
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "19",
+    "name": "Green Tea",
+    "price": 149,
+    "originalPrice": 179,
+    "discount": 17,
+    "category": "Beverages",
+    "image": "https://images.unsplash.com/photo-1556881286-fc6915169721?w=400&h=300&fit=crop",
+    "description": "Premium Japanese green tea bags. Delicate flavor with natural antioxidants.",
+    "unit": "20 bags",
+    "inStock": true,
+    "badge": "20% OFF",
+    "rating": 4.6,
+    "reviews": 145,
+    "tags": [
+      "healthy",
+      "organic"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "20",
+    "name": "Cold Brew Coffee",
+    "price": 249,
+    "originalPrice": 299,
+    "discount": 17,
+    "category": "Beverages",
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop",
+    "description": "Smooth, bold cold brew coffee made from 100% Arabica beans. Ready to drink.",
+    "unit": "32oz bottle",
+    "inStock": true,
+    "badge": "New",
+    "rating": 4.8,
+    "reviews": 213,
+    "tags": [
+      "popular",
+      "premium"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "21",
+    "name": "Mixed Nuts",
+    "price": 399,
+    "originalPrice": 499,
+    "discount": 20,
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?w=400&h=300&fit=crop",
+    "description": "Premium mix of almonds, cashews, pecans, and walnuts. Lightly salted and roasted.",
+    "unit": "per jar (16oz)",
+    "inStock": true,
+    "badge": "20% OFF",
+    "rating": 4.7,
+    "reviews": 176,
+    "tags": [
+      "healthy",
+      "protein"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "22",
+    "name": "Dark Chocolate Bar",
+    "price": 149,
+    "originalPrice": 149,
+    "discount": 0,
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1548907040-4baa42d10919?w=400&h=300&fit=crop",
+    "description": "Rich 72% dark chocolate made from single-origin cocoa beans. Smooth and indulgent.",
+    "unit": "3.5oz bar",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 134,
+    "tags": [
+      "premium"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "23",
+    "name": "Tortilla Chips",
+    "price": 129,
+    "originalPrice": 129,
+    "discount": 0,
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1600952841320-db92ec4047ca?w=400&h=300&fit=crop",
+    "description": "Crispy stone-ground corn tortilla chips with a hint of sea salt. Perfect with salsa or guacamole.",
+    "unit": "per bag (13oz)",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 98,
+    "tags": [
+      "snacking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "24",
+    "name": "Trail Mix",
+    "price": 249,
+    "originalPrice": 299,
+    "discount": 17,
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&h=300&fit=crop",
+    "description": "Energizing trail mix with dried fruits, nuts, seeds, and dark chocolate pieces.",
+    "unit": "per bag (12oz)",
+    "inStock": true,
+    "badge": "Best Seller",
+    "rating": 4.6,
+    "reviews": 167,
+    "tags": [
+      "healthy",
+      "protein"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "25",
+    "name": "Apple",
+    "price": 120,
+    "originalPrice": 150,
+    "discount": 20,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/1510392/pexels-photo-1510392.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Fresh red apples, crisp and juicy. Perfect for snacking or baking.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "New",
+    "rating": 4.7,
+    "reviews": 89,
+    "tags": [
+      "healthy",
+      "popular"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "26",
+    "name": "Banana",
+    "price": 60,
+    "originalPrice": 60,
+    "discount": 0,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/2872755/pexels-photo-2872755.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Organic bananas, rich in potassium and natural energy.",
+    "unit": "per bunch",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 156,
+    "tags": [
+      "organic",
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "27",
+    "name": "Orange",
+    "price": 80,
+    "originalPrice": 99,
+    "discount": 19,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/2611810/pexels-photo-2611810.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Juicy oranges bursting with vitamin C. Great for juice or eating fresh.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 102,
+    "tags": [
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "28",
+    "name": "Grapes",
+    "price": 90,
+    "originalPrice": 110,
+    "discount": 18,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/708777/pexels-photo-708777.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Fresh green grapes, sweet and seedless. Perfect for snacking.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.6,
+    "reviews": 78,
+    "tags": [
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "29",
+    "name": "Mango",
+    "price": 150,
+    "originalPrice": 199,
+    "discount": 25,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/2294471/pexels-photo-2294471.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Sweet tropical mangoes, perfectly ripe and aromatic.",
+    "unit": "each",
+    "inStock": true,
+    "badge": "Best Seller",
+    "rating": 4.9,
+    "reviews": 201,
+    "tags": [
+      "popular",
+      "seasonal"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "30",
+    "name": "Pineapple",
+    "price": 110,
+    "originalPrice": 110,
+    "discount": 0,
+    "category": "Fruits",
+    "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400&h=400&fit=crop",
+    "description": "Tropical pineapple with sweet, tangy flavor. Great for smoothies.",
+    "unit": "each",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 67,
+    "tags": [
+      "tropical"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "31",
+    "name": "Strawberry",
+    "price": 200,
+    "originalPrice": 250,
+    "discount": 20,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/934066/pexels-photo-934066.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Fresh strawberries, hand-picked at peak ripeness.",
+    "unit": "per box",
+    "inStock": true,
+    "badge": "20% OFF",
+    "rating": 4.8,
+    "reviews": 145,
+    "tags": [
+      "popular",
+      "seasonal"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "32",
+    "name": "Watermelon",
+    "price": 70,
+    "originalPrice": 70,
+    "discount": 0,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/1313267/pexels-photo-1313267.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Refreshing watermelon, juicy and sweet. Perfect for summer.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 93,
+    "tags": [
+      "seasonal"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "33",
+    "name": "Papaya",
+    "price": 85,
+    "originalPrice": 100,
+    "discount": 15,
+    "category": "Fruits",
+    "image": "/images/papaya.png",
+    "description": "Healthy papaya rich in vitamins and digestive enzymes.",
+    "unit": "each",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 54,
+    "tags": [
+      "healthy",
+      "tropical"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "34",
+    "name": "Kiwi",
+    "price": 220,
+    "originalPrice": 280,
+    "discount": 21,
+    "category": "Fruits",
+    "image": "https://images.pexels.com/photos/867349/pexels-photo-867349.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Exotic kiwi fruit with tangy-sweet flavor. Rich in vitamin C.",
+    "unit": "per pack (4)",
+    "inStock": true,
+    "badge": "New",
+    "rating": 4.6,
+    "reviews": 88,
+    "tags": [
+      "exotic",
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "35",
+    "name": "Potato",
+    "price": 30,
+    "originalPrice": 30,
+    "discount": 0,
+    "category": "Vegetables",
+    "image": "https://images.pexels.com/photos/144248/potatoes-vegetables-erdfrucht-bio-144248.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Organic potatoes, versatile and filling. Great for roasting, mashing, or frying.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 134,
+    "tags": [
+      "essential",
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "36",
+    "name": "Onion",
+    "price": 35,
+    "originalPrice": 45,
+    "discount": 22,
+    "category": "Vegetables",
+    "image": "https://images.pexels.com/photos/4197444/pexels-photo-4197444.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Fresh yellow onions, a kitchen staple for every meal.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 98,
+    "tags": [
+      "essential",
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "37",
+    "name": "Carrot",
+    "price": 50,
+    "originalPrice": 60,
+    "discount": 17,
+    "category": "Vegetables",
+    "image": "https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Crunchy orange carrots, packed with beta-carotene and fiber.",
+    "unit": "per lb",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 76,
+    "tags": [
+      "healthy"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "38",
+    "name": "Butter",
+    "price": 120,
+    "originalPrice": 120,
+    "discount": 0,
+    "category": "Dairy",
+    "image": "https://images.pexels.com/photos/531334/pexels-photo-531334.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Rich creamy butter, perfect for cooking, baking, and spreading.",
+    "unit": "per stick",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 112,
+    "tags": [
+      "essential",
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "39",
+    "name": "Curd",
+    "price": 50,
+    "originalPrice": 50,
+    "discount": 0,
+    "category": "Dairy",
+    "image": "/images/curd.png",
+    "description": "Fresh creamy curd with probiotic cultures. Great for digestion.",
+    "unit": "per tub (16oz)",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 89,
+    "tags": [
+      "healthy",
+      "protein"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "40",
+    "name": "Paneer",
+    "price": 300,
+    "originalPrice": 350,
+    "discount": 14,
+    "category": "Dairy",
+    "image": "/images/paneer.png",
+    "description": "Soft fresh paneer (cottage cheese). Perfect for curries and grilling.",
+    "unit": "per block (8oz)",
+    "inStock": true,
+    "badge": "New",
+    "rating": 4.7,
+    "reviews": 167,
+    "tags": [
+      "protein",
+      "cooking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "41",
+    "name": "Chocolate Cake",
+    "price": 500,
+    "originalPrice": 600,
+    "discount": 17,
+    "category": "Bakery",
+    "image": "https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Rich chocolate cake with layers of frosting. Perfect for celebrations.",
+    "unit": "whole cake",
+    "inStock": true,
+    "badge": "Best Seller",
+    "rating": 4.9,
+    "reviews": 234,
+    "tags": [
+      "popular",
+      "dessert"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "42",
+    "name": "Cookies",
+    "price": 150,
+    "originalPrice": 150,
+    "discount": 0,
+    "category": "Bakery",
+    "image": "https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+    "description": "Crunchy chocolate chip cookies, freshly baked with real butter.",
+    "unit": "per pack (12)",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.6,
+    "reviews": 145,
+    "tags": [
+      "snacking"
+    ],
+    "stock": 50
+  },
+  {
+    "id": "43",
+    "name": "Appy Fizz",
+    "price": 18,
+    "originalPrice": 22,
+    "discount": 18,
+    "category": "Beverages",
+    "image": "/images/appy-fizz.png",
+    "description": "Sparkling apple juice-based drink, refreshing and fizzy. 250ml bottle.",
+    "unit": "250ml bottle",
+    "inStock": true,
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 98,
+    "tags": [
+      "popular",
+      "refreshing"
+    ],
+    "stock": 50
+  }
+]
